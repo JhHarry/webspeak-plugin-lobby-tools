@@ -1,0 +1,26 @@
+{
+  "manifest": {
+    "apiVersion": 2,
+    "id": "community.lobby-tools",
+    "name": "开黑工具箱",
+    "version": "1.1.0",
+    "author": "local",
+    "license": "MIT",
+    "description": "开黑分队与多人实时战术板，一次打开，随切随用。",
+    "scopes": [
+      "server",
+      "instance"
+    ],
+    "client": {
+      "entry": "client/index.html"
+    },
+    "server": {
+      "entry": "server/main.mjs"
+    }
+  },
+  "package": {
+    "ref": "e79e2fc060cce9ea586e5dd5c5c46ead77636857",
+    "path": "dist/community.lobby-tools-1.1.0.wplugin",
+    "sha256": "7e93c29c38f08725ebe825bdddf55300fb64e5fbd6fb3cd2794af5e727cf9b5e"
+  }
+}
