@@ -1,0 +1,12 @@
+{
+  "apiVersion": 2,
+  "id": "community.lobby-tools",
+  "name": "开黑工具箱",
+  "version": "1.1.0",
+  "author": "local",
+  "license": "MIT",
+  "description": "开黑分队与多人实时战术板，一次打开，随切随用。",
+  "scopes": ["server", "instance"],
+  "client": { "entry": "client/index.html" },
+  "server": { "entry": "server/main.mjs" }
+}
